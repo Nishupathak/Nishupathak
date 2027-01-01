@@ -1,272 +1,155 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&repeat=true&width=760&height=60&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=27\&duration=3000\&pause=1000\&color=3B82F6\&center=true\&vCenter=true\&repeat=true\&width=760\&height=60\&lines=Hi%2C+I)'m+Nishu+Pathak+%F0%9F%91%8B;Full+Stack+Developer+%7C+AI+Engineer;Building+Intelligent+AI+Applications;Founder+%40+Arcvolt+AI;Turning+Ideas+Into+Working+Products" alt="Typing animation" />
+<a href="https://github.com/Nishupathak">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&repeat=true&width=850&height=60&lines=Hi,+there+I'm+Nishu;Full+Stack+Developer+%7C+AI%2FML+Enthusiast;React+%7C+Next.js+%7C+Three.js;Python+%7C+FastAPI+%7C+Node.js;LLMs+%7C+RAG+%7C+Multi-Agent+Systems;Building+AI-powered+tools;Founder+of+Arcvolt+AI+Community;Learning+and+building+in+public" alt="Typing animation" />
+</a>
 
-### Full Stack Developer · AI/ML Enthusiast · Founder
-
-*Building products at the intersection of software engineering and artificial intelligence.*
-
-
-\
-
-
-
-
-\</div>
+</div>
 
 ---
 
-## 👩‍💻 About Me
+## 🙋‍♂️ About Me
 
-I'm a Full Stack Developer and aspiring AI/ML Engineer passionate about building practical, intelligent applications.
+> Building AI-powered tools that make reading and studying easier.
+> Taking ideas end to end, from intelligent backends to interactive frontend experiences.
 
-- 🚀 **Founder:** [Arcvolt AI](YOUR_ARCVOLT_WEBSITE_URL) — an AI studio and developer community.
-- 🤖 **Building:** Multi-agent AI systems, real-time applications and intelligent developer tools.
-- 🧠 **Problem Solving:** 500+ coding problems solved using C++.
-- 💻 **Experience:** Software Engineering Fellow at Headstarter AI and Full Stack Developer at Cognifyz Technologies.
-- 🔬 **Exploring:** Agentic AI, RAG, embeddings, computer vision and multimodal systems.
-- ✍️ **Writing:** Sharing technical learnings through Medium and Substack.
-- 🎯 **Philosophy:** Learn continuously. Build meaningfully. Ship consistently.
-
----
-
-## 🚀 What I'm Currently Working On
-
-| Project                   | Focus                                       | Status       |
-| ------------------------- | ------------------------------------------- | ------------ |
-| Multi-Agent AI Systems    | Agent orchestration, tool calling, LLMs     | 🔨 Building  |
-| Arcvolt AI                | AI studio, developer community and products | 🚀 Growing   |
-| Real-Time AI Applications | Streaming, FastAPI, intelligent interfaces  | 🔨 Building  |
-| AI/ML Engineering         | Computer vision, embeddings and ML          | 📚 Exploring |
+- 🔭 **Currently building:** Multi-Agent AI Systems, Real-time applications
+- 🛠️ **Recently built:** StudyLens with verified citations, quizzes, flashcards, a personal library, and fact-checking
+- 🚀 **Founder:** [Arcvolt AI](YOUR_ARCVOLT_URL) — A developer community to connect, collaborate, build side projects, share opportunities and grow together.
+- 🎯 **Focus:** Full Stack Development · AI Engineering · LLM Integration · Agentic AI
+- 🌱 **Exploring:** Semantic Search · Embeddings · RAG · Computer Vision · Local LLMs
+- 🧠 **Problem Solving:** 500+ coding problems solved in C++
 
 ---
 
-## 💼 Experience
+## 🧩 LeetCode Info
 
-### 🚀 Founder — Arcvolt AI
-
-`August 2025 – Present`
-
-- Founded an AI studio and developer community.
-- Lead product development and work with paying clients.
-- Created a collaborative space for developers to build side projects, share knowledge and practise problem-solving.
-
-### 🤖 Software Engineer Fellow — Headstarter AI
-
-`July 2024 – September 2024`
-
-- Developed websites and web applications during a remote software engineering fellowship.
-- Translated product ideas into functional applications.
-- Collaborated with teammates and delivered working software.
-
-### 💻 Full Stack Developer — Cognifyz Technologies
-
-`February 2024 – March 2024`
-
-- Developed responsive frontend interfaces.
-- Integrated APIs, backend logic and data handling.
-- Debugged and tested applications to improve functionality.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f401227c-611c-434b-95cb-c3e40562d763" alt="Animation" height="110" />
+  <img src="https://github.com/user-attachments/assets/6db59952-e4a2-4d7e-8242-5a91994763c2" alt="Animation" height="110" />
+  <img src="https://github.com/user-attachments/assets/b0497bf0-cc55-497d-9402-b86b77f74f51" alt="Animation" height="110" />
+  <img src="https://github.com/user-attachments/assets/39a65f8f-5bee-43e9-bb64-179e7b83b71e" alt="Animation" height="110" />
+</p>
 
 ---
 
-## 🧠 Featured Projects
+## 📈 Current Statistics
 
-### 01. StudyLens — Smarter Chrome Extension
-
-**Stack:** Python · FastAPI · JavaScript · Groq · Tavily · TF-IDF
-
-An AI-powered reading companion that turns web articles into interactive learning experiences.
-
-- Built citation verification to reject unsupported quotations.
-- Implemented TF-IDF chunk ranking for long-form articles.
-- Added AI-powered answers, quizzes, flashcards and fact-checking.
-- Achieved approximately 3-second responses in testing.
-- Tested across 20+ websites with 20 users.
-
-[Explore Repository](YOUR_STUDYLENS_GITHUB_URL)
-
-### 02. Chaos Boardroom — Multi-Agent Idea Validator
-
-**Stack:** React · Three.js · FastAPI · SQLite · LLM APIs
-
-A 3D virtual boardroom where four AI agents debate startup ideas and evaluate their feasibility.
-
-- Designed a multi-agent workflow with specialised agent roles.
-- Implemented structured AI responses and judge-based evaluation.
-- Handled API failures using retries, backoff and fallback models.
-- Streamed model responses to improve perceived responsiveness.
-- Generates a structured MVP development plan.
-
-[Explore Repository](YOUR_CHAOS_BOARDROOM_GITHUB_URL)
-
-### 03. AI Robot — Voice + Vision Assistant
-
-**Stack:** Python · FastAPI · React · OpenCV · MediaPipe
-
-A hands-free intelligent assistant combining voice interaction, computer vision and LLM capabilities.
-
-- Integrated voice commands and conversational AI.
-- Implemented adaptive voice detection.
-- Developed real-time computer vision features.
-- Built a React dashboard for interaction and monitoring.
-- Supports 20+ voice commands and approximately 30 FPS vision processing in testing.
-
-[Explore Repository](YOUR_AI_ROBOT_GITHUB_URL)
+<p align="center">
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub stats" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="Top languages" />
+</p>
 
 ---
 
-## 🛠️ Technical Arsenal
+## 🌐 Connect With Me
 
-### Languages
-
-
-
-
-
-
-\
-
-
-### Frontend & Creative Development
-
-
-
-
-
-
-\
-
-
-### Backend & Databases
-
-
-
-
-
-
-
-
-\
-
-
-### AI, ML & Agentic Systems
-
-
-
-
-
-
-
-
-
-
-\
-
-
-### Cloud, DevOps & Tools
-
-
-
-
-
-
-
-\
-
+<p>
+  <a href="https://www.linkedin.com/in/nishu-pathak-391266242/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:nishupathak142@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="YOUR_ARCVOLT_URL">
+    <img src="https://img.shields.io/badge/ARCVOLT_AI-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="Arcvolt AI" />
+  </a>
+</p>
 
 ---
 
-## 🏆 Achievements & Milestones
+## 💻 Tech Stack
 
-\<details> \<summary>\<b>Competitive Programming & Problem Solving\</b>\</summary>
+### 💻 Languages
 
-- Solved 500+ coding problems across programming platforms.
-- Earned the LeetCode 365 Days badge.
-- Strong foundation in C++, DSA and problem-solving.
+<p>
+  <img src="https://img.shields.io/badge/C++-21262d?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++" />
+  <img src="https://img.shields.io/badge/C-21262d?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" />
+  <img src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-21262d?style=flat-square&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/SQL-21262d?style=flat-square&logo=mysql&logoColor=4479A1" alt="SQL" />
+  <img src="https://img.shields.io/badge/HTML5-21262d?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-21262d?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
+</p>
 
-\</details>
+### ⚛️ Frontend & Creative Development
 
-\<details>
-\<summary>\<b>Hackathons & Innovation\</b>\</summary>
+<p>
+  <img src="https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-21262d?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-21262d?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-21262d?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/Three.js-21262d?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/HTML_Canvas-21262d?style=flat-square" alt="HTML Canvas" />
+  <img src="https://img.shields.io/badge/Electron-21262d?style=flat-square&logo=electron&logoColor=47848F" alt="Electron" />
+  <img src="https://img.shields.io/badge/Chrome_Extensions_MV3-21262d?style=flat-square&logo=googlechrome&logoColor=4285F4" alt="Chrome Extensions" />
+  <img src="https://img.shields.io/badge/Redux-21262d?style=flat-square&logo=redux&logoColor=764ABC" alt="Redux" />
+</p>
 
-- Participated in 15+ hackathons and ideathons.
-- Secured Top 10 position with MentorLink in a Google Developer Student Club, BPIT ideathon (November 2023).
+### ⚡ Backend & Databases
 
-\</details>
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-21262d?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Django-21262d?style=flat-square&logo=django&logoColor=092E20" alt="Django" />
+  <img src="https://img.shields.io/badge/Node.js-21262d?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-21262d?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/REST_APIs-21262d?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Server_Sent_Events-21262d?style=flat-square" alt="Server Sent Events" />
+  <img src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-21262d?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/SQLite-21262d?style=flat-square&logo=sqlite&logoColor=003B57" alt="SQLite" />
+  <img src="https://img.shields.io/badge/BigQuery-21262d?style=flat-square&logo=googlebigquery&logoColor=669DF6" alt="BigQuery" />
+  <img src="https://img.shields.io/badge/Supabase-21262d?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Firebase-21262d?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Pydantic-21262d?style=flat-square&logo=pydantic&logoColor=E92063" alt="Pydantic" />
+</p>
 
-\<details>
-\<summary>\<b>Certifications & Programs\</b>\</summary>
+### 🤖 AI & LLM
 
-- Postman API Fundamentals Student Expert.
-- Google Cloud Arcade Facilitator Program — Gold League.
-- Hands-on Google Cloud labs and skill challenges.
+<p>
+  <img src="https://img.shields.io/badge/Groq_API-21262d?style=flat-square" alt="Groq API" />
+  <img src="https://img.shields.io/badge/Gemini_API-21262d?style=flat-square" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/Claude_API-21262d?style=flat-square" alt="Claude API" />
+  <img src="https://img.shields.io/badge/LangChain-21262d?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/RAG-21262d?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/Embeddings-21262d?style=flat-square" alt="Embeddings" />
+  <img src="https://img.shields.io/badge/Vector_Databases-21262d?style=flat-square" alt="Vector Databases" />
+  <img src="https://img.shields.io/badge/Multi--Agent_Systems-21262d?style=flat-square" alt="Multi-Agent Systems" />
+  <img src="https://img.shields.io/badge/Tool_Calling-21262d?style=flat-square" alt="Tool Calling" />
+  <img src="https://img.shields.io/badge/Prompt_Engineering-21262d?style=flat-square" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/Tavily_Search_API-21262d?style=flat-square" alt="Tavily Search API" />
+  <img src="https://img.shields.io/badge/TF--IDF_Retrieval-21262d?style=flat-square" alt="TF-IDF Retrieval" />
+  <img src="https://img.shields.io/badge/OpenCV-21262d?style=flat-square&logo=opencv&logoColor=5C3EE8" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/MediaPipe-21262d?style=flat-square" alt="MediaPipe" />
+  <img src="https://img.shields.io/badge/PyTorch-21262d?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-21262d?style=flat-square&logo=scikitlearn&logoColor=F7931E" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/NumPy-21262d?style=flat-square&logo=numpy&logoColor=013243" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-21262d?style=flat-square&logo=pandas&logoColor=150458" alt="Pandas" />
+</p>
 
-\</details>
+### ☁️ Cloud & Tools
 
-\<details>
-\<summary>\<b>Technical Writing\</b>\</summary>
-
-- Publish technical articles and developer insights on Medium and Substack.
-- Share experiences, project learnings and engineering concepts.
-
-\</details>
+<p>
+  <img src="https://img.shields.io/badge/AWS-21262d?style=flat-square&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/Google_Cloud-21262d?style=flat-square&logo=googlecloud&logoColor=4285F4" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/Docker-21262d?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-21262d?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-21262d?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-21262d?style=flat-square&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Postman-21262d?style=flat-square&logo=postman&logoColor=FF6C37" alt="Postman" />
+  <img src="https://img.shields.io/badge/Vercel-21262d?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Render-21262d?style=flat-square" alt="Render" />
+  <img src="https://img.shields.io/badge/Resend-21262d?style=flat-square" alt="Resend" />
+  <img src="https://img.shields.io/badge/Figma-21262d?style=flat-square&logo=figma&logoColor=F24E1E" alt="Figma" />
+  <img src="https://img.shields.io/badge/Canva-21262d?style=flat-square&logo=canva&logoColor=00C4CC" alt="Canva" />
+</p>
 
 ---
 
-## 🎓 Education
+<sub>Thanks for stopping by. Feedback and ideas are always welcome.</sub>
 
-**Bachelor of Technology — Computer Science & Engineering**
-
-Chaudhary Devi Lal University, Sirsa
-
-`2021 – 2025`
-
-- CGPA: **8.98**
-- Academic Excellence: **10.00 CGPA in 7th Semester**
-
----
-
-## 📊 GitHub Statistics
-
-\<div align="center">
-
-\<img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub statistics" />
-\<img width="49%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages" />
-
-\<br/>
-
-\<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Nishupathak&theme=github-dark-blue&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Nishupathak\&theme=github-dark-blue\&hide_border=true)" alt="GitHub streak" />
-
-\<br/>
-
-\<img width="90%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Nishupathak&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Nishupathak\&theme=github-compact\&hide_border=true\&area=true)" alt="Contribution graph" />
-
-\</div>
-
----
-
-## 🧩 LeetCode Journey
-
-\<div align="center">
-
-\<img src="[https://github.com/user-attachments/assets/f401227c-611c-434b-95cb-c3e40562d763](https://github.com/user-attachments/assets/f401227c-611c-434b-95cb-c3e40562d763)" height="110" alt="LeetCode badge" /> \<img src="[https://github.com/user-attachments/assets/6db59952-e4a2-4d7e-8242-5a91994763c2](https://github.com/user-attachments/assets/6db59952-e4a2-4d7e-8242-5a91994763c2)" height="110" alt="LeetCode badge" /> \<img src="[https://github.com/user-attachments/assets/b0497bf0-cc55-497d-9402-b86b77f74f51](https://github.com/user-attachments/assets/b0497bf0-cc55-497d-9402-b86b77f74f51)" height="110" alt="LeetCode badge" /> \<img src="[https://github.com/user-attachments/assets/39a65f8f-5bee-43e9-bb64-179e7b83b71e](https://github.com/user-attachments/assets/39a65f8f-5bee-43e9-bb64-179e7b83b71e)" height="110" alt="LeetCode badge" />
-
-\</div>
-
----
-
-## 🌐 Let's Connect
-
-\<div align="center">
-
-**Interested in AI, full-stack development, open-source and building meaningful products?**
-
-
-\
-
-
-*Building today. Learning every day. Engineering what's next.*
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:1D4ED8,100:0D1117\&height=100\&section=footer)" width="100%" alt="Footer decoration" />
-
-\</div>
